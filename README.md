@@ -37,7 +37,7 @@ Project ini adalah contoh backend REST API menggunakan Next.js (API Routes), Typ
 ### a. Clone Repository
 
 ```bash
-git clone https://github.com/kataembah/nextjs15-rest-api.git
+git clone https://github.com/buildwithranu/nextjs15-rest-api
 cd nextjs15-rest-api
 ```
 
